@@ -11,7 +11,7 @@ services:
       - postgres-data:/var/lib/postgresql/data
 
   media:
-    image: rustfs/rustfs:1.0.4
+    image: rustfs/rustfs:1.0.7
     environment:
       RUSTFS_ACCESS_KEY: namastay
       RUSTFS_SECRET_KEY: namastay-local

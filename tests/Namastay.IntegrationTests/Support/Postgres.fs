@@ -81,7 +81,7 @@ module Database =
 /// One RustFS container, the same S3 store that local development uses.
 type MediaFixture() =
     let container =
-        ContainerBuilder("rustfs/rustfs:1.0.4")
+        ContainerBuilder("rustfs/rustfs:1.0.7")
             .WithEnvironment("RUSTFS_ACCESS_KEY", "namastay")
             .WithEnvironment("RUSTFS_SECRET_KEY", "namastay-local")
             .WithPortBinding(9000, true)
