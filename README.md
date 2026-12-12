@@ -20,8 +20,8 @@ Namastay is a free trip planner for first-time visitors to India. Swipe through 
 
 ## Tech Stack
 
-[![F#](https://img.shields.io/badge/F%23-10-378BBA?style=for-the-badge&logo=fsharp&logoColor=white)](https://fsharp.org/)
-[![.NET](https://img.shields.io/badge/.NET-10-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)](https://dotnet.microsoft.com/)
+[![F#](https://img.shields.io/badge/F%23-11-378BBA?style=for-the-badge&logo=fsharp&logoColor=white)](https://fsharp.org/)
+[![.NET](https://img.shields.io/badge/.NET-11-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)](https://dotnet.microsoft.com/)
 [![ASP.NET Core](https://img.shields.io/badge/ASP.NET_Core-Minimal_APIs-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)](https://learn.microsoft.com/aspnet/core/fundamentals/minimal-apis)
 [![Fable](https://img.shields.io/badge/Fable-5-378BBA?style=for-the-badge)](https://fable.io/)
 [![React](https://img.shields.io/badge/React-19-149ECA?style=for-the-badge&logo=react&logoColor=white)](https://react.dev/)
@@ -32,7 +32,7 @@ Namastay is a free trip planner for first-time visitors to India. Swipe through 
 
 ## Quick Start
 
-You need the .NET 10 SDK, Node and Docker.
+You need the .NET 11 SDK, Node and Docker.
 
 ```bash
 make setup

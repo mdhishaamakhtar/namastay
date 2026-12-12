@@ -3,21 +3,21 @@
   "isRoot": true,
   "tools": {
     "fable": {
-      "version": "5.26.0",
+      "version": "5.28.0",
       "commands": [
         "fable"
       ],
       "rollForward": false
     },
     "fantomas": {
-      "version": "8.1.0",
+      "version": "8.1.3",
       "commands": [
         "fantomas"
       ],
       "rollForward": false
     },
     "dotnet-fsharplint": {
-      "version": "0.27.0",
+      "version": "0.27.2",
       "commands": [
         "dotnet-fsharplint"
       ],
